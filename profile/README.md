@@ -6,7 +6,7 @@ We build our own products and ship production AI for clients, with a focus on qu
 
 ## Products
 
-**[Ère](https://github.com/The-Elixirs-Lab/ere)**: a research and paper-trading platform for algorithmic strategies on African and emerging-market exchanges. AI committee reviews, walk-forward validation, a custom Python runner, and paper trading behind risk gates. Status: staging, paper trading live, live execution in development.
+**[Ère](https://github.com/The-Elixirs-Lab/ere-overview)**: a research and paper-trading platform for algorithmic strategies on African and emerging-market exchanges. AI committee reviews, walk-forward validation, a custom Python runner, and paper trading behind risk gates. Status: staging, paper trading live, live execution in development.
 
 ## Selected work
 
